@@ -1,0 +1,11 @@
+Endpoints
+
+Método	    Endpoint	        Descripción	            Autenticación
+POST	    /api/register	    Registrar usuario	        No
+POST	    /api/login	        Iniciar sesión	            No
+GET	        /api/products	    Listar productos	        No
+GET	        /api/products/{id}	Consultar producto	        No
+POST	    /api/products	    Crear producto	        Bearer Token
+PUT	        /api/products/{id}	Actualizar producto	    Bearer Token
+DELETE	    /api/products/{id}	Eliminar producto	    Bearer Token
+POST	    /api/orders	        Crear orden de compra	Bearer Token
